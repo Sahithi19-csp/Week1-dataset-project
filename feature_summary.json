@@ -1,0 +1,11 @@
+{
+  "engineered_features": [
+    "amount_log",
+    "recency_days",
+    "rolling_mean_3",
+    "*_code",
+    "*_std",
+    "amount_mm"
+  ],
+  "notes": "amount_log to reduce skew; recency_days and rolling_mean_3 to capture customer temporal behavior"
+}

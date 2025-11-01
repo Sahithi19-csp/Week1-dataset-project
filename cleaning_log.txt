@@ -1,0 +1,7 @@
+Parsed transaction_date, nulls=0
+device_type NaNs filled with mode='desktop'
+amount NaNs filled with median=52.405
+Amount IQR-based bounds: lower=-89.64249999999998, upper=216.8175
+Detected 279 outliers by IQR method.
+Capped 'amount' to [p1=-0.31389999999999924, p99=393.4364000000019] into new column 'amount_capped'.
+Flagged refunds in 'is_refund'. Count=53
